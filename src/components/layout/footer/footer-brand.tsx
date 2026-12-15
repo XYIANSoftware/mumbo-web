@@ -19,7 +19,7 @@ export function FooterBrand({
 		>
 			<Link href='/' className='mb-4 inline-block max-w-full'>
 				<img
-					src='/images/mumbo-assets/Mumbo_logo.png'
+					src='/images/mumbo-assets/Mumbo_Logo.png'
 					alt='Mumbo'
 					className='h-[clamp(3.25rem,5vw+2rem,10rem)] w-auto max-w-[min(100%,22rem)] object-contain object-left'
 				/>

@@ -5,7 +5,7 @@ export const metadata: Metadata = createPageMetadata({
 	title: 'Socials',
 	description: 'Find Mumbo on all social platforms and stay connected',
 	path: '/socials',
-	imagePath: '/images/mumbo-assets/Mumbo_logo.png',
+	imagePath: '/images/mumbo-assets/Mumbo_Logo.png',
 	imageAlt: 'Mumbo socials',
 })
 
