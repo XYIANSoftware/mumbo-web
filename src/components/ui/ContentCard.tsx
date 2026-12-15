@@ -1,7 +1,7 @@
 import { Button } from 'primereact/button'
 import { FaSpotify, FaSoundcloud, FaYoutube } from 'react-icons/fa'
 import { MusicLink } from '@/types/content'
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 
 interface ContentCardProps {
 	link: MusicLink

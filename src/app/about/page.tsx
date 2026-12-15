@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 import Image from 'next/image'
 import { PageHeader } from '@/components/ui/PageHeader'
 import { Card } from 'primereact/card'

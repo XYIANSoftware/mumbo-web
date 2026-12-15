@@ -16,7 +16,7 @@ Built and maintained by [XYIAN Software](https://github.com/XYIANSoftware).
 | --------- | -------------------------------------------------------------- |
 | Framework | Next.js 16.5 (App Router), React 19.3, TypeScript 6.0          |
 | UI        | PrimeReact 10, PrimeFlex, PrimeIcons, Tailwind CSS 4           |
-| Motion    | Framer Motion 12                                               |
+| Motion    | Motion 15                                                      |
 | Data      | Static JSON and constants for public pages; Supabase for admin |
 | Tests     | Vitest + React Testing Library, Playwright                     |
 | Hosting   | Netlify                                                        |
