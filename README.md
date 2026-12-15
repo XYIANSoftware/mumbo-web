@@ -113,12 +113,17 @@ The first Playwright run needs a browser: `npx playwright install chromium`.
 
 ## Deployment
 
-Netlify builds the site with the Node version in `netlify.toml`. Every pull
-request gets a deploy preview, and merging to the production branch (`main`)
-publishes to mumbobeatz.com.
+| Branch        | Role                                                          |
+| ------------- | ------------------------------------------------------------- |
+| `development` | Default branch. Pull requests target it; Netlify branch deploy |
+| `production`  | Netlify production branch; publishes to mumbobeatz.com        |
 
-Work on a feature branch and open a pull request. Check the deploy preview
-before merging.
+1. Work on a feature branch and open a pull request against `development`.
+   CI runs and Netlify builds a deploy preview.
+2. To release, open a pull request from `development` into `production`.
+   Merging it publishes the site.
+
+Netlify builds with the Node version in `netlify.toml`.
 
 ## Ownership
 
