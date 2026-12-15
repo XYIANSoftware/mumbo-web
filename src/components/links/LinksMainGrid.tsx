@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 import type { Link } from '@/types/content'
 import { LinksMainTile } from './links-main-tile'
 

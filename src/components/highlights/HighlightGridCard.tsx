@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
 import { Card } from 'primereact/card'
 import { Button } from 'primereact/button'
 import { HIGHLIGHT_CARD_SHELL_CLASS } from '@/constants/highlights-layout'

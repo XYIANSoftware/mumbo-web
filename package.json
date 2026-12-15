@@ -17,13 +17,13 @@
 		"test:e2e": "playwright test"
 	},
 	"dependencies": {
-		"@supabase/ssr": "^0.10.2",
-		"@supabase/supabase-js": "^2.105.1",
-		"framer-motion": "^12.38.0",
+		"@supabase/ssr": "^0.12.7",
+		"@supabase/supabase-js": "^2.120.0",
+		"motion": "^15.0.2",
 		"next": "^16.5.1",
 		"primeflex": "^4.0.0",
-		"primeicons": "^7.0.0",
-		"primereact": "^10.9.7",
+		"primeicons": "^8.1.0",
+		"primereact": "^10.9.9",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
 		"react-hook-form": "^7.75.0",
