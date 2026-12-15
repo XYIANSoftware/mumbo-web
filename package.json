@@ -4,13 +4,14 @@
 	"private": true,
 	"type": "module",
 	"engines": {
-		"node": ">=22.13.0"
+		"node": ">=24"
 	},
 	"scripts": {
 		"dev": "next dev",
 		"build": "next build",
 		"start": "next start",
-		"lint": "eslint ."
+		"lint": "eslint .",
+		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
 		"@supabase/ssr": "^0.10.2",
@@ -27,13 +28,13 @@
 	},
 	"devDependencies": {
 		"@tailwindcss/postcss": "^4.2.4",
-		"@types/node": "^22.19.17",
-		"@types/react": "^19.2.0",
-		"@types/react-dom": "^19.2.0",
-		"eslint": "^9.39.4",
+		"@types/node": "^24.19.5",
+		"@types/react": "^19.3.4",
+		"@types/react-dom": "^19.3.0",
+		"eslint": "^10.17.0",
 		"eslint-config-next": "^16.5.1",
 		"postcss": "^8.5.13",
 		"tailwindcss": "^4.2.4",
-		"typescript": "^5.9.3"
+		"typescript": "~6.0"
 	}
 }
