@@ -103,7 +103,7 @@ The first Playwright run needs a browser: `npx playwright install chromium`.
 
 - **Unit and component tests** sit next to the code as `*.test.ts(x)`.
   Supabase is mocked; no keys are needed.
-- **Smoke tests** in `e2e/` build the site with no Supabase env, then check on
+- **Smoke tests** in `e2e/` build the site (with no Supabase env in CI) and check on
   desktop and mobile that every public route renders without site errors, the
   navigation works, legacy routes redirect and `/admin` requires sign-in.
   Third-party embeds are blocked so the run does not depend on the network.
