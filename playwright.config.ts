@@ -17,7 +17,8 @@ export default defineConfig({
 		{ name: 'desktop', use: { ...devices['Desktop Chrome'] } },
 		{ name: 'mobile', use: { ...devices['Pixel 7'] } },
 	],
-	// Runs the production build, with no Supabase env, like the public site.
+	// Runs the production build. CI has no Supabase env, like the public site;
+	// locally a .env.local is picked up if present.
 	webServer: {
 		command: `npm run build && npm run start -- -p ${PORT}`,
 		url: baseURL,

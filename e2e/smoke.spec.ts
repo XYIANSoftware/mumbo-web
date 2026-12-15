@@ -51,6 +51,8 @@ for (const { path, heading, title } of PAGES) {
 		if (title) {
 			await expect(page).toHaveTitle(title)
 		}
+		// Let hydration and effects finish so late errors are caught too.
+		await page.waitForLoadState('networkidle')
 		expect(errors).toEqual([])
 	})
 }
