@@ -1,21 +1,13 @@
 import { redirect } from 'next/navigation'
-import { createClient } from '@/utils/supabase/server'
 import AdminDashboard from '@/components/admin/AdminDashboard'
+import { getAdminUser } from '@/lib/admin-auth'
 
 export const dynamic = 'force-dynamic'
 
 export default async function AdminPage() {
-	const supabase = await createClient()
-
-	const { data: { user } } = await supabase.auth.getUser()
+	const user = await getAdminUser()
 
 	if (!user) {
-		redirect('/admin/login')
-	}
-
-	const isAdmin = user.email === process.env.ADMIN_EMAIL
-
-	if (!isAdmin) {
 		redirect('/admin/login')
 	}
 
