@@ -35,7 +35,7 @@ export default function Header() {
 	const start = (
 		<Link href='/' className='flex align-items-center gap-2 no-underline'>
 			<img
-				src='/images/mumbo-assets/Mumbo_logo.png'
+				src='/images/mumbo-assets/Mumbo_Logo.png'
 				alt='Mumbo'
 				className='h-10 w-auto'
 			/>
@@ -43,7 +43,7 @@ export default function Header() {
 	)
 
 	const center = (
-		<nav className='hidden md:flex gap-6'>
+		<nav className='hidden md:flex gap-6' aria-label='Main'>
 			{SITE_NAV_ITEMS.map(item => (
 				<Link
 					key={item.path}

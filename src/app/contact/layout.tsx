@@ -5,7 +5,7 @@ export const metadata: Metadata = createPageMetadata({
 	title: 'Contact',
 	description: 'Bookings, collabs, and contact links for Mumbo',
 	path: '/contact',
-	imagePath: '/images/mumbo-assets/Mumbo_logo.png',
+	imagePath: '/images/mumbo-assets/Mumbo_Logo.png',
 	imageAlt: 'Contact Mumbo',
 })
 

@@ -40,7 +40,7 @@ export default function AboutPage() {
 						</div>
 						<div className='relative mx-auto mb-8 flex h-[clamp(4rem,10vw,11rem)] w-full max-w-[22rem] justify-center'>
 							<Image
-								src='/images/mumbo-assets/Mumbo_logo.png'
+								src='/images/mumbo-assets/Mumbo_Logo.png'
 								alt='Mumbo'
 								fill
 								className='object-contain object-center'

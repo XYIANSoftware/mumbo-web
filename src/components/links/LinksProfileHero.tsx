@@ -13,7 +13,7 @@ export function LinksProfileHero() {
 		>
 			<div className='relative w-40 h-40 sm:w-48 sm:h-48 mx-auto mb-4'>
 				<Image
-					src='/images/mumbo-assets/Mumbo_logo.png'
+					src='/images/mumbo-assets/Mumbo_Logo.png'
 					alt='Mumbo'
 					fill
 					className='object-contain'
