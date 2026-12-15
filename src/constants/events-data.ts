@@ -2,7 +2,7 @@ import eventsRaw from '@/data/events.json'
 import type { Event } from '@/types/content'
 
 /** Rows in `src/data/events.json` (same shape as former API / JSON file). */
-interface EventJsonRow {
+export interface EventJsonRow {
 	id?: string
 	title: string
 	description?: string
@@ -19,7 +19,7 @@ interface EventJsonRow {
 	updated_at?: string | null
 }
 
-function mapRow(row: EventJsonRow): Event {
+export function mapEventRow(row: EventJsonRow): Event {
 	const stableId =
 		row.id ?? `local-${row.date}-${row.title}`.replace(/\s+/g, '-')
 	const rawStatus = (row.status ?? 'UPCOMING').toUpperCase()
@@ -49,4 +49,4 @@ function mapRow(row: EventJsonRow): Event {
 }
 
 /** Site events from static JSON — single source for `/events` and `/api/events`. */
-export const SITE_EVENTS: Event[] = (eventsRaw as EventJsonRow[]).map(mapRow)
+export const SITE_EVENTS: Event[] = (eventsRaw as EventJsonRow[]).map(mapEventRow)
