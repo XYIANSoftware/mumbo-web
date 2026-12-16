@@ -9,6 +9,10 @@ updates:
       minor-and-patch:
         update-types: [minor, patch]
     ignore:
+      # PrimeFlex 4 colour utilities read PrimeReact 11 theme variables (--p-*),
+      # which PrimeReact 10 does not define. Stay on PrimeFlex 3.
+      - dependency-name: primeflex
+        versions: ['>=4.0.0']
       # eslint-config-next and typescript-eslint support TypeScript below 6.1.
       - dependency-name: typescript
         versions: ['>=6.1.0']
