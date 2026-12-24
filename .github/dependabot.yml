@@ -16,6 +16,12 @@ updates:
       # eslint-config-next and typescript-eslint support TypeScript below 6.1.
       - dependency-name: typescript
         versions: ['>=6.1.0']
+      # PrimeReact 11 and PrimeIcons 8 are under the commercial PrimeUI licence.
+      # Stay on PrimeReact 10.9.x (MIT) and PrimeIcons 7 (MIT).
+      - dependency-name: primereact
+        versions: ['>=11.0.0']
+      - dependency-name: primeicons
+        versions: ['>=8.0.0']
 
   - package-ecosystem: github-actions
     directory: /
